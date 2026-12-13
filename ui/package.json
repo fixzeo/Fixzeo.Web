@@ -12,9 +12,7 @@
   "dependencies": {
     "next": "16.5.0",
     "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "@fixzeo/shared": "^0.1.0",
-    "@fixzeo/ui-tokens": "^0.1.0"
+    "react-dom": "19.3.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
